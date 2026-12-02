@@ -1,0 +1,6 @@
+import { z } from "zod";
+
+export const bookTicketSchema = z.object({
+  event_id: z.number().int().positive("Event ID must be a positive integer"),
+  tickets_booked: z.number().int().positive("Tickets booked must be at least 1"),
+});
