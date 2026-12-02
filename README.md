@@ -4,9 +4,7 @@ A scalable, modular backend platform for managing community events, ticket reser
 
 ## 🚀 Live Deployment
 
-**Live URL:** https://eventhive-api.onrender.com
-
-**Documentation URL:** https://eventhive-api.onrender.com/api-docs
+**Live URL:** https://eventhive-api.vercel.app
 
 ## 📋 Environment Variables
 
@@ -24,7 +22,7 @@ NODE_ENV=development
 
 ### Prerequisites
 - Node.js LTS (22.x or 24.x)
-- PostgreSQL database (NeonDB, Supabase, or Aiven)
+- PostgreSQL database (NeonDB)
 
 ### Installation
 
@@ -184,5 +182,5 @@ Three tables: `users`, `events`, `bookings` with proper constraints.
 - Zod for validation (optional)
 
 **Repository:** https://github.com/Shabazdev/eventhive-api
-**Live Deployment:** https://eventhive-api.onrender.com
+**Live Deployment:** https://eventhive-api.vercel.app
 **Interview Video:** https://drive.google.com/drive/folders/11rEqZQk-hrzMb-B845zdJ8r_DCI-bO8E?usp=drive_link
