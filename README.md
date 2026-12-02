@@ -165,7 +165,7 @@ Three tables: `users`, `events`, `bookings` with proper constraints.
 
 ## 🎤 Interview Video
 
-**Video Link:** https://youtu.be/example
+**Video Link:** https://drive.google.com/drive/folders/11rEqZQk-hrzMb-B845zdJ8r_DCI-bO8E?usp=drive_link
 
 **Questions Answered:**
 1. JWT Authentication Flow
