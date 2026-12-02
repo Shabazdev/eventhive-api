@@ -185,4 +185,4 @@ Three tables: `users`, `events`, `bookings` with proper constraints.
 
 **Repository:** https://github.com/Shabazdev/eventhive-api
 **Live Deployment:** https://eventhive-api.onrender.com
-**Interview Video:** https://youtu.be/example
+**Interview Video:** https://drive.google.com/drive/folders/11rEqZQk-hrzMb-B845zdJ8r_DCI-bO8E?usp=drive_link
